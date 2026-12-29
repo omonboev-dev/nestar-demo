@@ -1,8 +1,10 @@
 // Page router CSR uchun
 
+import withLayoutBasic from "@/libs/components/layout/LayoutBasic";
+import { NextPage } from "next";
 import { useState } from "react";
 
-const Community = () => {
+const Community: NextPage = () => {
   console.log("COMMUNITY COMPONENT - PAGES ROUTER");
   const [title, setTitle] = useState<string>("hello");
   return (
@@ -15,4 +17,4 @@ const Community = () => {
   );
 };
 
-export default Community;
+export default withLayoutBasic(Community);
