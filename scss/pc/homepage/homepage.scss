@@ -1,4 +1,341 @@
-.home-page {
-  width: 100%;
-  background: #ffffff;
+#pc-wrap {
+  .home-page {
+    position: relative;
+    width: 100%;
+    background: #ffffff;
+
+    /** Bo'lim sarlavhasi: to'rtala bo'limda bir xil **/
+    .info-box {
+      width: 100%;
+      height: 73px;
+      flex-direction: row;
+      justify-content: space-between;
+      .left {
+        span {
+          display: block;
+          color: #181a20;
+          font-family: $font;
+          font-size: 34px;
+          font-weight: 500;
+          line-height: 46px;
+          letter-spacing: -0.5px;
+        }
+        p {
+          margin-top: 6px;
+          color: #181a20;
+          font-family: $font;
+          font-size: 14px;
+          line-height: 18px;
+        }
+      }
+      .right {
+        display: flex;
+        align-items: flex-end;
+        .pagination-box {
+          display: flex;
+          gap: 40px;
+          svg {
+            color: #181a20;
+            cursor: pointer;
+          }
+          .swiper-button-disabled {
+            opacity: 0.35;
+            cursor: default;
+          }
+        }
+        .more-box {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          span {
+            color: #181a20;
+            font-family: $font;
+            font-size: 15px;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+
+    /** Property kartasi: Trend, Popular va Top uchun umumiy **/
+    .top-card-box,
+    .popular-card-box {
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #dddddd;
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      &:hover {
+        transform: scale(1.03);
+      }
+      .card-img {
+        position: relative;
+        width: 100%;
+        height: 202px;
+        background-size: cover;
+        background-position: center;
+        .status {
+          position: absolute;
+          top: 19px;
+          left: 19px;
+          width: 111px;
+          height: 29px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 6px;
+          background: #eb6753;
+          border-radius: 6px;
+          img {
+            width: 14px;
+          }
+          span {
+            color: #ffffff;
+            font-family: $font;
+            font-size: 12px;
+            font-weight: 600;
+          }
+        }
+        .price {
+          position: absolute;
+          left: 11px;
+          bottom: 11px;
+          padding: 0 12px;
+          height: 39px;
+          display: flex;
+          align-items: center;
+          color: #181a20;
+          background: #ffffff;
+          border-radius: 6px;
+          font-family: $font;
+          font-size: 15px;
+          font-weight: 600;
+        }
+      }
+      .info {
+        padding: 22px 22px 0;
+        height: 150px;
+        box-sizing: content-box;
+        .title {
+          display: block;
+          color: #181a20;
+          font-family: $font;
+          font-size: 15px;
+          font-weight: 600;
+          line-height: 20px;
+        }
+        .desc {
+          margin-top: 6px;
+          color: #717171;
+          font-family: $font;
+          font-size: 13px;
+          line-height: 20px;
+        }
+        .options {
+          margin: 14px 0 16px;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          div {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+          }
+          img {
+            width: 17px;
+            height: 17px;
+          }
+          span {
+            color: #181a20;
+            font-family: $font;
+            font-size: 13px;
+            line-height: 20px;
+          }
+        }
+        .bott {
+          margin-top: 14px;
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          p {
+            color: #181a20;
+            font-family: $font;
+            font-size: 13px;
+          }
+          .view-like-box {
+            display: flex;
+            align-items: center;
+            svg {
+              color: #7c7c7c;
+            }
+            .liked {
+              color: #eb2f1f;
+            }
+            .view-cnt {
+              margin: 0 0 0 3px;
+              color: #717171;
+              font-family: $font;
+              font-size: 13px;
+            }
+            .view-cnt + svg {
+              margin-left: 10px;
+            }
+          }
+        }
+      }
+    }
+
+    /** Swiper: padding hover paytida karta kesilmasligi uchun **/
+    .trend-property-swiper,
+    .popular-property-swiper,
+    .top-property-swiper {
+      width: 100%;
+      padding: 10px;
+    }
+
+    /** TREND PROPERTIES **/
+    .trend-properties {
+      width: 100%;
+      height: 697px;
+      padding-top: 112px;
+      .card-box {
+        margin-top: 63px;
+        flex-direction: row;
+        .trend-property-slide {
+          width: 300px;
+        }
+        .empty-list {
+          width: 100%;
+          height: 374px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: #717171;
+          font-family: $font;
+          font-size: 16px;
+          border: 1px dashed #dddddd;
+          border-radius: 12px;
+        }
+      }
+    }
+
+    /** POPULAR PROPERTIES **/
+    .popular-properties {
+      width: 100%;
+      height: 817px;
+      padding-top: 137px;
+      background: #f7f7f7;
+      .card-box {
+        margin-top: 33px;
+        flex-direction: row;
+        .popular-property-slide {
+          width: 400px;
+        }
+      }
+      .popular-card-box .card-img .price {
+        left: 19px;
+        bottom: 20px;
+      }
+    }
+
+    /** ADVERTISEMENT **/
+    .video-frame {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 679px;
+      background: #181a20;
+      box-shadow: 0 0 35px rgba(0, 0, 0, 0.75);
+      video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    /** TOP PROPERTIES **/
+    .top-properties {
+      width: 100%;
+      height: 698px;
+      padding-top: 112px;
+      .card-box {
+        margin-top: 64px;
+        flex-direction: row;
+        .top-property-slide {
+          width: 300px;
+        }
+      }
+    }
+
+    /** TOP AGENTS **/
+    .top-agents {
+      width: 100%;
+      height: 722px;
+      padding-top: 157px;
+      background: #f7f7f7;
+      .wrapper {
+        margin-top: 83px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        .switch-btn {
+          width: 52px;
+          height: 52px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #ffffff;
+          border-radius: 50%;
+          box-shadow: 0 10px 40px rgba(24, 26, 32, 0.05);
+          cursor: pointer;
+          svg {
+            width: 15px;
+            height: 15px;
+            color: #181a20;
+          }
+          &.swiper-button-disabled {
+            cursor: default;
+            svg {
+              opacity: 0.35;
+            }
+          }
+        }
+        .card-wrapper {
+          width: 1145px;
+          margin-right: 25px;
+          .top-agents-slide {
+            width: 209px;
+          }
+        }
+        .top-agent-card {
+          align-items: center;
+          cursor: pointer;
+          img {
+            width: 209px;
+            height: 209px;
+            border-radius: 50%;
+            object-fit: cover;
+          }
+          strong {
+            margin-top: 21px;
+            color: #181a20;
+            font-family: $font;
+            font-size: 15px;
+            font-weight: 600;
+            line-height: 22px;
+          }
+          span {
+            margin-top: 3px;
+            color: #181a20;
+            font-family: $font;
+            font-size: 15px;
+            line-height: 22px;
+          }
+        }
+      }
+    }
+  }
 }
