@@ -8,44 +8,45 @@ import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
 
 const withLayoutBasic = (Component: any) => {
   return (props: any) => {
-    const router = useRouter();
     const device = useDeviceDetect();
 
+    const router = useRouter();
+    const header = useMemo(() => {
+      switch (router.pathname) {
+        case "/property":
+          return {
+            title: "Property Search",
+            desc: "We are glad to see you again!",
+            bgImage: "/img/banner/properties.png",
+          };
+        case "/agent":
+          return {
+            title: "Agents",
+            desc: "Home / For Rent",
+            bgImage: "/img/banner/agents.webp",
+          };
+        case "/community":
+          return {
+            title: "Community",
+            desc: "Home / For Rent",
+            bgImage: "/img/banner/header2.svg",
+          };
+        case "/cs":
+          return {
+            title: "CS",
+            desc: "We are glad to see you again!",
+            bgImage: "/img/banner/header2.svg",
+          };
+        default:
+          return {
+            title: "Search",
+            desc: "We are glad to see you again!",
+            bgImage: "/img/banner/properties.png",
+          };
+      }
+    }, [router.pathname]);
+
     if (device === "mobile") {
-      const header = useMemo(() => {
-        switch (router.pathname) {
-          case "/property":
-            return {
-              title: "Property Search",
-              desc: "We are glad to see you again!",
-              bgImage: "/img/banner/properties.png",
-            };
-          case "/agent":
-            return {
-              title: "Agents",
-              desc: "Home / For Rent",
-              bgImage: "/img/banner/agents.webp",
-            };
-          case "/community":
-            return {
-              title: "Community",
-              desc: "Home / For Rent",
-              bgImage: "/img/banner/header2.svg",
-            };
-          case "/cs":
-            return {
-              title: "CS",
-              desc: "We are glad to see you again!",
-              bgImage: "/img/banner/header2.svg",
-            };
-          default:
-            return {
-              title: "Search",
-              desc: "We are glad to see you again!",
-              bgImage: "/img/banner/properties.png",
-            };
-        }
-      }, [router.pathname]);
       return (
         <>
           <Head>
