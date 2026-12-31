@@ -1,3 +1,5 @@
+import { useMemo } from "react";
+import { useRouter } from "next/router";
 import { Stack } from "@mui/material";
 import Head from "next/head";
 import Top from "../Top";
@@ -5,6 +7,32 @@ import Footer from "../Footer";
 
 const withLayoutBasic = (Component: any) => {
   return (props: any) => {
+    const router = useRouter();
+
+    // Banner rasmi va yozuvlari sahifa manziliga qarab tanlanadi
+    const header = useMemo(() => {
+      switch (router.pathname) {
+        case "/property":
+          return {
+            title: "Property Search",
+            desc: "We are glad to see you again!",
+            bgImage: "/img/banner/properties.png",
+          };
+        case "/agent":
+          return {
+            title: "Agents",
+            desc: "Home / For Rent",
+            bgImage: "/img/banner/agents.webp",
+          };
+        default:
+          return {
+            title: "Search",
+            desc: "We are glad to see you again!",
+            bgImage: "/img/banner/properties.png",
+          };
+      }
+    }, [router.pathname]);
+
     return (
       <>
         <Head>
@@ -15,10 +43,13 @@ const withLayoutBasic = (Component: any) => {
             <Top />
           </Stack>
 
-          <Stack className={"header-basic"}>
+          <Stack
+            className={"header-basic"}
+            style={{ backgroundImage: `url(${header.bgImage})` }}
+          >
             <Stack className={"container"}>
-              <strong>Search</strong>
-              <span>We are glad to see you again!</span>
+              <strong>{header.title}</strong>
+              <span>{header.desc}</span>
             </Stack>
           </Stack>
 

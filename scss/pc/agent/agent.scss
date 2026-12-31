@@ -1,0 +1,130 @@
+#pc-wrap {
+  #agent-list-page {
+    width: 100%;
+    padding: 147px 0 78px;
+    background: #ffffff;
+
+    /** Qidiruv va Sort by **/
+    .filter {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      .left {
+        input {
+          width: 333px;
+          height: 50px;
+          padding: 0 20px;
+          color: #181a20;
+          background: #ffffff;
+          border: 1px solid #dddddd;
+          border-radius: 25px;
+          outline: none;
+          font-family: $font;
+          font-size: 14px;
+          &:focus {
+            border-color: #181a20;
+          }
+        }
+      }
+      .right {
+        display: flex;
+        align-items: center;
+        span {
+          color: #181a20;
+          font-family: $font;
+          font-size: 16px;
+        }
+        button {
+          padding: 6px 8px;
+          margin-left: 10px;
+          color: #181a20;
+          font-family: $font;
+          font-size: 14px;
+          font-weight: 600;
+          text-transform: none;
+        }
+      }
+    }
+
+    /** Agent kartalari: bir qatorda 5 ta **/
+    .card-wrap {
+      margin-top: 35px;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 27px;
+    }
+
+    .agent-card {
+      width: 233px;
+      height: 355px;
+      cursor: pointer;
+      .agent-img {
+        position: relative;
+        width: 100%;
+        height: 273px;
+        background-color: #f7f7f7;
+        background-size: cover;
+        background-position: center;
+        border-radius: 12px;
+        .badge {
+          position: absolute;
+          top: 12px;
+          left: 12px;
+          padding: 0 12px;
+          height: 38px;
+          display: flex;
+          align-items: center;
+          color: #ffffff;
+          background: #eb6753;
+          border-radius: 6px;
+          font-family: $font;
+          font-size: 12px;
+          font-weight: 600;
+        }
+      }
+      .agent-desc {
+        margin-top: 23px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        .agent-info {
+          strong,
+          span {
+            display: block;
+            color: #181a20;
+            font-family: $font;
+            font-size: 15px;
+            line-height: 26px;
+          }
+          strong {
+            font-weight: 600;
+          }
+        }
+        .view-like-box {
+          display: flex;
+          align-items: center;
+          svg {
+            color: #717171;
+          }
+          .view-cnt {
+            margin: 0 0 0 8px;
+            color: #181a20;
+            font-family: $font;
+            font-size: 13px;
+          }
+          .view-cnt + svg {
+            margin-left: 9px;
+          }
+        }
+      }
+    }
+
+    .total {
+      margin-top: 50px;
+      color: #181a20;
+      font-family: $font;
+      font-size: 14px;
+      text-align: center;
+    }
+  }
+}
