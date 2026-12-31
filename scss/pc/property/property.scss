@@ -1,0 +1,348 @@
+#pc-wrap {
+  #property-list-page {
+    width: 100%;
+    padding: 60px 0 130px;
+    background: #f7f7f7;
+
+    /** Sort by **/
+    .right {
+      height: 40px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      span {
+        color: #181a20;
+        font-family: $font;
+        font-size: 16px;
+      }
+      button {
+        padding: 6px 8px;
+        margin-left: 10px;
+        color: #181a20;
+        font-family: $font;
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: none;
+      }
+    }
+
+    .property-page {
+      width: 100%;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+
+      /** Chap tomon: filter **/
+      .filter-config {
+        width: 339px;
+        height: 1034px;
+        padding: 30px 24px 0;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 1px 4px rgba(24, 26, 32, 0.07);
+        .title {
+          color: #181a20;
+          font-family: $font;
+          font-size: 14px;
+          font-weight: 600;
+          line-height: 22px;
+        }
+        .input-box {
+          margin-top: 13px;
+          flex-direction: row;
+          align-items: center;
+          .search-input {
+            width: 250px;
+            height: 53px;
+            border-radius: 8px;
+            img {
+              width: 18px;
+              margin-right: 14px;
+            }
+            input {
+              font-family: $font;
+              font-size: 14px;
+            }
+            fieldset {
+              border: 1px solid #dddddd;
+            }
+          }
+          button {
+            margin-left: 1px;
+          }
+        }
+        .filter-section {
+          margin-top: 28px;
+        }
+        .check-row {
+          height: 34px;
+          display: flex;
+          align-items: center;
+          cursor: pointer;
+          .MuiCheckbox-root {
+            padding: 0;
+            margin-right: 9px;
+            &:not(.Mui-checked) {
+              color: #717171;
+            }
+          }
+          span {
+            color: #181a20;
+            font-family: $font;
+            font-size: 14px;
+          }
+        }
+        .location {
+          height: 158px;
+          margin-top: 39px;
+          .title {
+            margin-bottom: 5px;
+          }
+          .check-row {
+            height: 29px;
+          }
+        }
+        .type {
+          margin-top: 18px;
+        }
+        .type .title,
+        .options .title {
+          margin-bottom: 5px;
+        }
+        .rooms {
+          margin-top: 25px;
+        }
+        .bedrooms {
+          margin-top: 30px;
+        }
+        .options {
+          margin-top: 30px;
+        }
+        .square {
+          margin-top: 24px;
+        }
+        .price {
+          margin-top: 30px;
+        }
+        .button-group {
+          margin-top: 10px;
+          flex-direction: row;
+          button {
+            flex: 1;
+            min-width: 0;
+            height: 43px;
+            padding: 0;
+            color: #181a20;
+            font-family: $font;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: none;
+            border: 1px solid #c4c4c4;
+            border-left-width: 0;
+            border-radius: 0;
+            &:first-child {
+              border-left-width: 1px;
+              border-radius: 12px 0 0 12px;
+            }
+            &:last-child {
+              border-radius: 0 12px 12px 0;
+            }
+            &.on {
+              box-shadow: inset 0 0 0 2px #181a20;
+              border-color: #181a20;
+            }
+          }
+        }
+        .range-box {
+          margin-top: 6px;
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          .line {
+            width: 12px;
+            height: 2px;
+            background: #181a20;
+          }
+          .MuiFormControl-root {
+            width: 130px;
+          }
+          .MuiSelect-select {
+            padding: 14px;
+            font-family: $font;
+            font-size: 14px;
+          }
+          fieldset {
+            border-color: #e4e4e4;
+          }
+          input[type="number"] {
+            width: 130px;
+            height: 48px;
+            padding: 0 15px;
+            color: #181a20;
+            background: #ffffff;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            font-family: $font;
+            font-size: 14px;
+          }
+        }
+        .price .range-box {
+          margin-top: 10px;
+        }
+      }
+
+      /** O'ng tomon: kartalar va pagination **/
+      .main-config {
+        width: 936px;
+        .list-config {
+          min-height: 855px;
+          flex-direction: row;
+          flex-wrap: wrap;
+          align-content: flex-start;
+          gap: 31px 23px;
+        }
+        .pagination-config {
+          margin-top: 116px;
+          align-items: center;
+          p {
+            margin-top: 17px;
+            color: #181a20;
+            font-family: $font;
+            font-size: 24px;
+            font-weight: 300;
+          }
+        }
+      }
+
+      .card-config {
+        width: 296px;
+        height: 412px;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 1px 4px rgba(24, 26, 32, 0.07);
+        overflow: hidden;
+        cursor: pointer;
+        .top {
+          position: relative;
+          width: 100%;
+          height: 240px;
+          background-size: cover;
+          background-position: center;
+          .top-badge {
+            position: absolute;
+            top: 19px;
+            left: 16px;
+            width: 80px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3px;
+            background: #eb6753;
+            border-radius: 6px;
+            img {
+              width: 14px;
+            }
+            span {
+              color: #ffffff;
+              font-family: $font;
+              font-size: 15px;
+            }
+          }
+          .price-box {
+            position: absolute;
+            left: 20px;
+            bottom: 20px;
+            padding: 0 16px;
+            height: 41px;
+            display: flex;
+            align-items: center;
+            color: #181a20;
+            background: #ffffff;
+            border-radius: 6px;
+            font-family: $font;
+            font-size: 15px;
+            font-weight: 600;
+          }
+        }
+        .bottom {
+          padding: 21px 16px 0;
+          .name {
+            display: block;
+            color: #181a20;
+            font-family: $font;
+            font-size: 15px;
+            font-weight: 600;
+            line-height: 20px;
+          }
+          .address {
+            margin-top: 6px;
+            color: #717171;
+            font-family: $font;
+            font-size: 13px;
+            line-height: 20px;
+          }
+          .options {
+            margin-top: 18px;
+            height: 25px;
+            display: flex;
+            gap: 20px;
+            div {
+              display: flex;
+              align-items: center;
+              gap: 6px;
+            }
+            img {
+              width: 18px;
+              height: 18px;
+            }
+            div:nth-child(2) img {
+              width: 25px;
+              height: 25px;
+            }
+            span {
+              color: #181a20;
+              font-family: $font;
+              font-size: 13px;
+              line-height: 20px;
+            }
+          }
+          .type-buttons {
+            margin-top: 34px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            .type {
+              display: flex;
+              gap: 7px;
+              span {
+                color: #181a20;
+                font-family: $font;
+                font-size: 13px;
+                font-weight: 500;
+              }
+            }
+            .view-like-box {
+              display: flex;
+              align-items: center;
+              svg {
+                color: #7c7c7c;
+              }
+              .liked {
+                margin-left: 9px;
+                color: #e3352d;
+              }
+              .view-cnt {
+                margin: 0 0 0 9px;
+                color: #181a20;
+                font-family: $font;
+                font-size: 13px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
