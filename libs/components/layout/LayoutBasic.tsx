@@ -24,6 +24,12 @@ const withLayoutBasic = (Component: any) => {
             desc: "Home / For Rent",
             bgImage: "/img/banner/agents.webp",
           };
+        case "/community":
+          return {
+            title: "Community",
+            desc: "Home / For Rent",
+            bgImage: "/img/banner/header2.svg",
+          };
         default:
           return {
             title: "Search",

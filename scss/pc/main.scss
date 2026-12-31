@@ -4,6 +4,7 @@
 @import "./property/property.scss";
 @import "./property/detail.scss";
 @import "./agent/agent.scss";
+@import "./community/community.scss";
 
 #pc-wrap {
   #top {
@@ -154,6 +155,7 @@
     width: 100%;
     height: 557px;
     background-size: cover;
+    box-shadow: inset 10px 40px 150px 40px rgb(24, 22, 36);
     .container {
       margin-top: 180px;
       flex-direction: column;
