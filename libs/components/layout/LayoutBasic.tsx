@@ -30,6 +30,12 @@ const withLayoutBasic = (Component: any) => {
             desc: "Home / For Rent",
             bgImage: "/img/banner/header2.svg",
           };
+        case "/cs":
+          return {
+            title: "CS",
+            desc: "We are glad to see you again!",
+            bgImage: "/img/banner/header2.svg",
+          };
         default:
           return {
             title: "Search",

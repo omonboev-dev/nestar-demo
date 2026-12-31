@@ -1,0 +1,202 @@
+#pc-wrap {
+  #cs-page {
+    width: 100%;
+    padding: 58px 0 61px;
+    background: #ffffff;
+
+    .cs-info {
+      text-align: center;
+      strong {
+        display: block;
+        color: #000000;
+        font-family: $font;
+        font-size: 34px;
+        font-weight: 600;
+        line-height: 40px;
+      }
+      p {
+        color: #717171;
+        font-family: $font;
+        font-size: 16px;
+        line-height: 20px;
+      }
+    }
+
+    /** Notice / FAQ tugmalari **/
+    .cs-tabs {
+      margin: 50px auto 0;
+      display: flex;
+      button {
+        width: 204px;
+        height: 46px;
+        color: #717171;
+        background: #ffffff;
+        border: 1px solid #dddddd;
+        font-family: $font;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        &:first-child {
+          border-radius: 4px 0 0 4px;
+        }
+        &:last-child {
+          border-radius: 0 4px 4px 0;
+        }
+        &.active {
+          color: #ffffff;
+          background: #eb6753;
+          border-color: #eb6753;
+        }
+      }
+    }
+
+    .title {
+      margin-top: 20px;
+      color: #000000;
+      font-family: $font;
+      font-size: 26px;
+      font-weight: 600;
+      line-height: 42px;
+    }
+
+    /** NOTICE **/
+    .notice-table {
+      margin-top: 19px;
+      border: 1px solid #ebebeb;
+      .table-head,
+      .table-row {
+        display: flex;
+        align-items: center;
+        .number {
+          width: 116px;
+          text-align: center;
+        }
+        .subject {
+          flex: 1;
+        }
+        .date {
+          width: 100px;
+          text-align: center;
+        }
+        span {
+          font-family: $font;
+          font-size: 14px;
+        }
+      }
+      .table-head {
+        height: 66px;
+        span {
+          color: #000000;
+        }
+        .subject {
+          text-align: center;
+        }
+      }
+      .table-row {
+        height: 60px;
+        border-top: 1px solid #ebebeb;
+        .number,
+        .date {
+          color: #717171;
+        }
+        .subject {
+          color: #000000;
+          font-size: 16px;
+        }
+        &.event {
+          height: 74px;
+          background: #f0d58f;
+          .date {
+            color: #5c5030;
+          }
+          em {
+            padding: 7px 9px;
+            color: #c43d2b;
+            border: 1px solid #c43d2b;
+            border-radius: 10px;
+            font-family: $font;
+            font-size: 12px;
+            font-style: normal;
+          }
+        }
+      }
+    }
+
+    /** FAQ **/
+    .categories {
+      margin-top: 50px;
+      padding: 0 13px;
+      display: flex;
+      button {
+        width: 182px;
+        height: 40px;
+        color: #717171;
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid transparent;
+        font-family: $font;
+        font-size: 14px;
+        cursor: pointer;
+        &.active {
+          color: #eb6753;
+          border-bottom-color: #eb6753;
+        }
+      }
+    }
+    .faq-list {
+      margin-top: 50px;
+      border: 1px solid #dddddd;
+      .MuiAccordion-root {
+        &::before {
+          display: none;
+        }
+        & + .MuiAccordion-root {
+          border-top: 1px solid #dddddd;
+        }
+      }
+      .MuiAccordionSummary-root {
+        min-height: 56px;
+        height: 56px;
+        padding: 0 15px 0 48px;
+      }
+      .MuiAccordionSummary-content {
+        margin: 0;
+        align-items: center;
+      }
+      .MuiAccordionDetails-root {
+        padding: 16px 48px;
+        display: flex;
+        align-items: center;
+        background: #f7f7f7;
+      }
+      .badge {
+        width: 36px;
+        height: 32px;
+        margin-right: 24px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+        background: #e92c28;
+        border-radius: 6px;
+        font-family: $font;
+        font-size: 17px;
+        &.answer-badge {
+          background: #181a20;
+        }
+      }
+      .question {
+        color: #181a20;
+        font-family: $font;
+        font-size: 16px;
+      }
+      .answer {
+        color: #4b4b4b;
+        font-family: $font;
+        font-size: 15px;
+        line-height: 24px;
+      }
+    }
+  }
+}
